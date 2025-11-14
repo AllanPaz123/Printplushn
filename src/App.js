@@ -1,25 +1,26 @@
-import logo from './logo.svg';
+import { Routes, Route} from 'react-router-dom';
 import './App.css';
+import Inicio from './pages/Inicio';
+import QuienesSomos from './pages/QuienesSomos';
+import Experiencias from './pages/Experiencias';
+import Marcas from './pages/Marcas';
+import Servicios from './pages/Servicios';
+import Contactanos from './pages/Contactanos';
+import SobreNosotros from './pages/SobreNosotros';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+    <Route path="/" element={<Inicio />} />
+    <Route path="/SobreNosotros" element={<SobreNosotros />} />
+    <Route path="/Experiencias" element={<Experiencias />} />
+    <Route path="/Marcas" element={<Marcas />} />
+    <Route path="/Servicios" element={<Servicios />} />
+    <Route path="/Contactanos" element={<Contactanos />} />
+   </Routes>
   );
+ 
+  
 }
 
 export default App;

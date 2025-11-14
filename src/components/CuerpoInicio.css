@@ -1,0 +1,299 @@
+
+.company-description2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: url('/public/imagenes/fondo1.jpg');
+  background-size: cover;
+  background-position: center;
+          /*background: rgba(179, 73, 3, 0.1);*/
+          /*background: rgba(72, 213, 79, 0.9);*/
+          color: white; /* importante para que el texto se vea sobre fondo oscuro */
+          z-index: 1;
+          margin-top: 30px;
+          padding: 20px;
+          font-size: 0.9rem;
+          line-height: 1.6;
+          max-width: 1100px;
+          /*border-radius: 8px;*/
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                    
+
+}
+
+.company-description2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: -1;
+} 
+.company-description2 p{
+  text-align: justify; 
+  margin-bottom: 20px;     
+  font-family: 'Poppins', sans-serif;     
+}  
+
+.company-description2 div {
+  flex: 2; /* El texto ocupa el 66% del espacio */
+  padding: 10px;
+}
+
+.company-description2 img {
+  max-width: 100%; /* La imagen ocupa el 33% del espacio */
+  height: 480px;
+  padding: 10px;
+  flex: 2; /* Ocupa el 33% del espacio */
+}
+
+.company-description2 video {
+  flex: 1; /* Ocupa el 33% del espacio */
+  max-width: 120%;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 35px;
+  /*border-radius: 8px;*/
+}
+  
+
+.company-description2 h1 { 
+  color: #ffffff;
+  
+}
+
+.company-description2 p{
+  color: #fff;
+
+  
+}
+
+.company-description2 a {
+  
+  color: #344be4;
+  text-decoration: none;  
+}
+.company-description2 a {
+  padding: 10px 22px; /* Espaciado interno */
+  font-size: 12.5px; /* Tamaño del texto */
+  text-decoration: none;  
+  font-family: 'Poppins', sans-serif;
+  background-color:  #247BA0; /* Color de fondo del botón */
+  color: #fff; /* Color del texto del botón */
+  cursor: pointer; /* Cursor al pasar el mouse */
+  transition: background-color 0.3s ease; /* Transición suave */
+  width: fit-content; /* con este logre dejar el cuadro del boton fiteado con el texto */
+  align-self: center; /* Centre el boton*/
+ 
+}
+
+
+
+.company-description2 a:hover {
+  text-decoration: none;
+  background-color:  #0fabee;
+   /* #eeb471    #0fabee*/
+  color: #ffffff;
+}
+
+
+
+
+@media (max-width: 1019px) { /* Ajusta el ancho según tus necesidades */
+  .company-description2 {
+    width: 92%;
+    flex-direction: column;
+    padding: 10px;
+    margin-left: 0;
+    padding: 10px;
+      
+   }  
+   
+
+   .company-description2 h1{
+      text-align: center;           
+   }  
+   
+   .company-description2 p{
+      text-align: justify; 
+                
+   }  
+
+   .company-description2 img {
+     max-width: 100%;
+      height: 420px;
+      align-items: center;
+     
+      margin-bottom: 30px;
+   }  
+   
+   .company-description2 video {
+    max-width: 85%;
+     /*height: 360px;*/
+     align-items: center;
+  }  
+  
+   
+
+ }
+
+
+/*resto de contenedores*/
+.print-section {
+  background-color: #247BA0; /* anaranjado suave */
+  padding: 40px 20px;
+  color: #fff;
+  align-items: center;
+}
+
+.content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  /*align-items: stretch;*/
+  justify-content: center; 
+  margin-bottom: 20px;
+}
+
+.company-description {
+  background: url('/public/imagenes/fondo-inicio.avif');
+  background-size: cover;
+  /*background-position: center;*/
+  font-family: 'Poppins', sans-serif;     
+  padding: 20px;
+  /*border-radius: 10px;*/
+  font-size: 15px;
+  line-height: 1.6;
+  color: white; /* importante para que el texto se vea sobre fondo oscuro */
+  z-index: 1;
+}
+.company-description a {
+  margin-top: 10px;
+  display: inline-block; /* Para que el botón se comporte como un bloque */
+  padding: 10px 30px; /* Espaciado interno */
+  font-size: 12.5px; /* Tamaño del texto */
+  text-decoration: none;  
+  font-family: 'Poppins', sans-serif;
+  background-color:  #247BA0; /* Color de fondo del botón */
+  color: #fff; /* Color del texto del botón */
+  cursor: pointer; /* Cursor al pasar el mouse */
+  transition: background-color 0.3s ease; /* Transición suave */
+  width: fit-content; /* con este logre dejar el cuadro del boton fiteado con el texto */
+  align-self: center; /* Centre el boton*/
+ 
+ 
+}
+.company-description a:hover {
+  text-decoration: none;
+  background-color:  #0fabee;
+   /* #eeb471    #0fabee*/
+  color: #ffffff;
+}
+.company-description p {
+  margin-bottom: 0;
+}
+
+
+.company-description::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* cambia el 0.5 para más o menos oscuridad */
+  z-index: -1;
+} 
+
+.company-description h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #fff;
+  font-family: 'Lato', sans-serif;
+}
+
+.company-description strong {
+  color: #fff;
+}
+
+.image {
+  background-size: cover;
+  background-position: center;
+  /*border-radius: 10px;*/
+  height: 415px;
+ 
+  transition: transform 0.3s ease-in-out;
+}
+
+.image:hover {
+  transform: scale(1.05);
+  
+}
+
+.scroll-fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+.scroll-fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .content-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .image {
+    height: 300px;
+  }
+}
+
+  /*cuadros*/
+  .contact-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #1a1a1a;
+    color: white;
+  }
+  .contact-boxes p{
+    margin-top: 5px;
+    font-size: 0.75em;
+    font-family: 'Poppins', sans-serif;
+
+  }
+  .contact-boxes h4{
+    font-size: 0.8em;
+    margin-top: 18px;
+
+  }
+  .contact-box {
+    flex: 1 1 25%;
+    height: 130px;
+    padding: 20px;
+    text-align: center;
+    min-width: 150px;
+    box-sizing: border-box;
+  }
+  
+  .contact-box.blue {
+    background-color: #2176c1;
+  }
+  
+  @media (max-width: 768px) {
+    .contact-box {
+      flex: 1 1 100%;
+      border-bottom: 1px solid #333;
+    }
+  
+    .contact-box:last-child {
+      border-bottom: none;
+    }
+  }
+  
